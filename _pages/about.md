@@ -38,9 +38,9 @@ Previously, I received my M.Ed. in Comparative and Global Studies in Education a
   h1.post-title {
     font-weight: 700 !important;
   }
-</style>
-<style>
-  h2 a[href$="/news/"] {
+
+  h2 a[href$="/news/"],
+  h2 a[href$="/publications/"] {
     text-transform: capitalize;
   }
 </style>
