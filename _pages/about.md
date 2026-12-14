@@ -35,6 +35,11 @@ My research explores how the common good is understood and enacted in higher edu
 
 Previously, I received my M.Ed. in Comparative and Global Studies in Education and Development from the University of Hong Kong and my B.A. in English from China University of Geosciences (Beijing).
 <style>
+  :root {
+    --global-theme-color: #68ACE5;
+    --global-hover-color: #68ACE5;
+  }
+
   h1.post-title {
     font-weight: 700 !important;
   }
