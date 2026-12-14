@@ -6,7 +6,7 @@ subtitle: ""
 
 profile:
   align: left
-  image: "Headshot 2.png"
+  image: Headshot.png
   image_circular: false
   more_info: >
     <h4><strong>Baiwen Peng</strong></h4>
