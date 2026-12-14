@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2015-10-22 15:59:00-0400
+date: 2026-10-29
 inline: true
 related_posts: false
 ---
 
-A simple inline announcement.
+I was selected to participate in the Faculty First-Look program at New York University, hosted by the Steinhardt School of Culture, Education, and Human Development.
