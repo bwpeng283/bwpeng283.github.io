@@ -4,11 +4,5 @@ permalink: /service/
 title: Service
 description:
 nav: true
-nav_order: 6
+nav_order: 3
 ---
-
-## Journal Reviewing
-
-## Professional and Academic Service
-
-## Community Engagement
