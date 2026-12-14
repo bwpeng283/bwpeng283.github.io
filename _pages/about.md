@@ -9,13 +9,12 @@ profile:
   image: "Headshot 2.png"
   image_circular: false
   more_info: >
-    <div style="text-align:center;">
-      <h4><strong>Baiwen Peng</strong></h4>
-      <p>Ph.D. Candidate</p>
-      <p>University of Minnesota, Twin Cities</p>
-      <p><strong>Education Alternatives | Comparative Education | Higher Education</strong></p>
-      <p><a href="mailto:peng0482@umn.edu">peng0482@umn.edu</a></p>
-    </div>
+    <h4><strong>Baiwen Peng</strong></h4>
+    <p>Ph.D. Candidate</p>
+    <p>Comparative and International Development Education</p>
+    <p>University of Minnesota, Twin Cities</p>
+    <p><strong>Education Alternatives | Comparative Education | Higher Education</strong></p>
+    <p><a href="mailto:peng0482@umn.edu">peng0482@umn.edu</a></p>
 
 selected_papers: true
 social: false
