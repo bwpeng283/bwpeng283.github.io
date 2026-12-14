@@ -7,13 +7,14 @@ subtitle: ""
 profile:
   align: left
   image: Headshot.png
-  image_circular: false
+  image_circular: true
   more_info: >
-    <h4><strong>Baiwen Peng</strong></h4>
-    <p>Ph.D. Candidate</p>
-    <p>University of Minnesota, Twin Cities</p>
-    <p><strong>Education Alternatives | Comparative Education | Higher Education</strong></p>
-    <p><a href="mailto:peng0482@umn.edu">peng0482@umn.edu</a></p>
+    <div style="text-align: center; font-family: Arial, sans-serif; font-size: 14px; line-height: 1.5;">
+      <p style="font-size: 20px; margin-bottom: 8px;"><strong>Baiwen Peng</strong></p>
+      <p style="margin-bottom: 4px;">Ph.D. Candidate</p>
+      <p style="margin-bottom: 4px;">University of Minnesota, Twin Cities</p>
+      <p><a href="mailto:peng0482@umn.edu">peng0482@umn.edu</a></p>
+    </div>
 
 selected_papers: true
 social: false
@@ -34,6 +35,8 @@ Hi! I am a Ph.D. candidate in Comparative and International Development Educatio
 My research explores how the common good is understood and enacted in higher education. My Ph.D. dissertation focuses on an informal learning community at a university in Hong Kong. The community offers an alternative to mainstream higher education models, with an emphasis on cultivating social responsibility and citizenship among undergraduate students. To account for the nature of this community, I developed *minjian* (民间), a Chinese concept meaning "among the people," as a theoretical framework.
 
 Previously, I received my M.Ed. in Comparative and Global Studies in Education and Development from the University of Hong Kong and my B.A. in English from China University of Geosciences (Beijing).
+
+#Comparative and International Education  #Education Alternatives  #Higher Education  # East Asia
 <style>
   :root {
     --global-theme-color: #68ACE5;
