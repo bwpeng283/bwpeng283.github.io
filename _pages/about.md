@@ -7,7 +7,7 @@ subtitle: ""
 profile:
   align: left
   image: Headshot.png
-  image_circular: true
+  image_circular: false
   more_info: >
     <div style="text-align: center; font-family: Arial, sans-serif; font-size: 14px; line-height: 1.5;">
       <p style="font-size: 20px; margin-bottom: 8px;"><strong>Baiwen Peng</strong></p>
