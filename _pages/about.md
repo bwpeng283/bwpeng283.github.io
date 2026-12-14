@@ -9,11 +9,24 @@ profile:
   image: Headshot.png
   image_circular: true
   more_info: >
-    <div style="text-align: center; font-family: Arial, sans-serif; font-size: 14px; line-height: 1.5;">
-      <p style="font-size: 20px; margin-bottom: 8px;"><strong>Baiwen Peng</strong></p>
-      <p style="margin-bottom: 4px;">Ph.D. Candidate</p>
-      <p style="margin-bottom: 4px;">University of Minnesota, Twin Cities</p>
-      <p><a href="mailto:peng0482@umn.edu">peng0482@umn.edu</a></p>
+    <div style="text-align:center; font-family:Arial,sans-serif; font-size:14px; line-height:1.6;">
+      <div style="font-size:20px; font-weight:700; margin-bottom:6px;">Baiwen Peng</div>
+      <div>Ph.D. Candidate</div>
+      <div>University of Minnesota, Twin Cities</div>
+
+      <div style="display:flex; justify-content:center; gap:12px; margin:15px 0;">
+        <a href="mailto:peng0482@umn.edu" title="Email" aria-label="Email" style="background:#68ACE5; color:white !important; width:36px; height:36px; border-radius:50%; display:inline-flex; align-items:center; justify-content:center; font-size:20px;">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+
+        <a href="https://www.linkedin.com/in/baiwen-peng-05ba672a3" title="LinkedIn" aria-label="LinkedIn" style="background:#68ACE5; color:white !important; width:36px; height:36px; border-radius:50%; display:inline-flex; align-items:center; justify-content:center; font-size:20px;">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+
+        <a href="https://scholar.google.com/citations?user=z1kW5C4AAAAJ" title="Google Scholar" aria-label="Google Scholar" style="background:#68ACE5; color:white !important; width:36px; height:36px; border-radius:50%; display:inline-flex; align-items:center; justify-content:center; font-size:23px;">
+          <i class="ai ai-google-scholar"></i>
+        </a>
+      </div>
     </div>
 
 selected_papers: true
