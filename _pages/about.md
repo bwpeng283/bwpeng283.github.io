@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: ""
 
@@ -34,3 +34,8 @@ Hi! I am a Ph.D. candidate in Comparative and International Development Educatio
 My research explores how the common good is understood and enacted in higher education. My Ph.D. dissertation focuses on an informal learning community at a university in Hong Kong. The community offers an alternative to mainstream higher education models, with an emphasis on cultivating social responsibility and citizenship among undergraduate students. To account for the nature of this community, I developed *minjian* (民间), a Chinese concept meaning "among the people," as a theoretical framework.
 
 Previously, I received my M.Ed. in Comparative and Global Studies in Education and Development from the University of Hong Kong and my B.A. in English from China University of Geosciences (Beijing).
+<style>
+  h1.post-title {
+    font-weight: 700 !important;
+  }
+</style>
