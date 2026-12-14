@@ -39,3 +39,8 @@ Previously, I received my M.Ed. in Comparative and Global Studies in Education a
     font-weight: 700 !important;
   }
 </style>
+<style>
+  h2 a[href$="/news/"] {
+    text-transform: capitalize;
+  }
+</style>
