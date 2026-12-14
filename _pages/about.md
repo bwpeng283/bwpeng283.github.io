@@ -7,7 +7,7 @@ subtitle: ""
 profile:
   align: left
   image: Headshot.png
-  image_circular: false
+  image_circular: true
   more_info: >
     <div style="text-align: center; font-family: Arial, sans-serif; font-size: 14px; line-height: 1.5;">
       <p style="font-size: 20px; margin-bottom: 8px;"><strong>Baiwen Peng</strong></p>
@@ -37,6 +37,10 @@ My research explores how the common good is understood and enacted in higher edu
 Previously, I received my M.Ed. in Comparative and Global Studies in Education and Development from the University of Hong Kong and my B.A. in English from China University of Geosciences (Beijing).
 
 #Comparative and International Education  #Education Alternatives  #Higher Education  # East Asia
+  h2:has(a[href$="/news/"]) {
+    clear: both;
+    padding-top: 30px;
+  }
 <style>
   :root {
     --global-theme-color: #68ACE5;
