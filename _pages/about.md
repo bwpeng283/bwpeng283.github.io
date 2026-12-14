@@ -2,18 +2,18 @@
 layout: about
 title: about
 permalink: /
-subtitle:
+subtitle: ""
 
 profile:
   align: left
   image: "Headshot 2.png"
   image_circular: false
   more_info: >
-    <div style="text-align: center;">
-      <h4 style="margin-bottom: 0.5rem;"><strong>Baiwen Peng</strong></h4>
-      <p style="margin-bottom: 0.3rem;">Ph.D. Candidate</p>
-      <p style="margin-bottom: 0.3rem;">University of Minnesota, Twin Cities</p>
-      <p style="margin-top: 1rem;"><strong>Education Alternatives | Comparative Education | Higher Education</strong></p>
+    <div style="text-align:center;">
+      <h4><strong>Baiwen Peng</strong></h4>
+      <p>Ph.D. Candidate</p>
+      <p>University of Minnesota, Twin Cities</p>
+      <p><strong>Education Alternatives | Comparative Education | Higher Education</strong></p>
       <p><a href="mailto:peng0482@umn.edu">peng0482@umn.edu</a></p>
     </div>
 
