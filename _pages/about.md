@@ -68,4 +68,33 @@ Previously, I received my M.Ed. in Comparative and Global Studies in Education a
   h2 a[href$="/publications/"] {
     text-transform: capitalize;
   }
+
+  h2:has(a[href$="/news/"]) {
+    clear: both;
+    padding-top: 30px;
+  }
+
+  @media (min-width: 576px) {
+    .publications .bibliography .abbr {
+      flex: 0 0 23% !important;
+      max-width: 23% !important;
+    }
+
+    .publications .bibliography .abbr + div {
+      flex: 1 !important;
+      max-width: none !important;
+      min-width: 0;
+    }
+  }
+
+  .publications .bibliography .abbr .badge {
+    white-space: nowrap !important;
+    font-size: 12px;
+    padding: 5px 6px;
+    width: 100%;
+  }
+</style>2 a[href$="/news/"],
+  h2 a[href$="/publications/"] {
+    text-transform: capitalize;
+  }
 </style>
