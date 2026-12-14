@@ -49,11 +49,8 @@ My research explores how the common good is understood and enacted in higher edu
 
 Previously, I received my M.Ed. in Comparative and Global Studies in Education and Development from the University of Hong Kong and my B.A. in English from China University of Geosciences (Beijing).
 
-#Comparative and International Education  #Education Alternatives  #Higher Education  # East Asia
-  h2:has(a[href$="/news/"]) {
-    clear: both;
-    padding-top: 30px;
-  }
+#Comparative and International Education  #Education Alternatives  #Higher Education  #East Asia
+
 <style>
   :root {
     --global-theme-color: #68ACE5;
@@ -92,9 +89,5 @@ Previously, I received my M.Ed. in Comparative and Global Studies in Education a
     font-size: 12px;
     padding: 5px 6px;
     width: 100%;
-  }
-</style>2 a[href$="/news/"],
-  h2 a[href$="/publications/"] {
-    text-transform: capitalize;
   }
 </style>
