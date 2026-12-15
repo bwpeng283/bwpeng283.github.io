@@ -17,6 +17,10 @@ This page provides an overview of my teaching experience, including university c
     --global-theme-color: #68ACE5;
     --global-hover-color: #68ACE5;
   }
+    #navbar .navbar-brand,
+  #navbar .navbar-brand span {
+    font-weight: 700 !important;
+  }
 </style>
 
 <script>
