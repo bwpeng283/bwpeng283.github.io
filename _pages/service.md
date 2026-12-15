@@ -82,3 +82,10 @@ Council of Graduate Students
     margin-bottom: 8px;
   }
 </style>
+
+<script>
+  document.querySelectorAll('#navbar a[href="/cv/"]').forEach(function(link) {
+    link.href = "/assets/pdf/Baiwen_Peng_CV.pdf";
+    link.setAttribute("download", "Baiwen_Peng_CV.pdf");
+  });
+</script>
