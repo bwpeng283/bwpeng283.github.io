@@ -49,3 +49,10 @@ Please feel free to reach out via [email](mailto:peng0482@umn.edu). I look forwa
     margin-bottom: 15px;
   }
 </style>
+
+<script>
+  document.querySelectorAll('#navbar a[href="/cv/"]').forEach(function(link) {
+    link.href = "/assets/pdf/Baiwen_Peng_CV.pdf";
+    link.setAttribute("download", "Baiwen_Peng_CV.pdf");
+  });
+</script>
