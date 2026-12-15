@@ -6,7 +6,6 @@ instructor: "Guest Lecturer: Baiwen Peng"
 year: 2026
 term: Fall
 location: "University of Minnesota, Twin Cities"
-course_id: social-inquiry
 ---
 
 ## Guest Lecture
