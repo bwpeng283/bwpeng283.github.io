@@ -91,3 +91,15 @@ Previously, I received my M.Ed. in Comparative and Global Studies in Education a
     width: 100%;
   }
 </style>
+
+<script>
+  document.querySelectorAll('#navbar a[href="/cv/"]').forEach(function(link) {
+    link.href = "/assets/pdf/Baiwen_Peng_CV.pdf";
+    link.setAttribute("download", "Baiwen_Peng_CV.pdf");
+  });
+</script><script>
+  document.querySelectorAll('#navbar a[href="/cv/"]').forEach(function(link) {
+    link.href = "/assets/pdf/Baiwen_Peng_CV.pdf";
+    link.setAttribute("download", "Baiwen_Peng_CV.pdf");
+  });
+</script>
