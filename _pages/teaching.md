@@ -18,3 +18,10 @@ This page provides an overview of my teaching experience, including university c
     --global-hover-color: #68ACE5;
   }
 </style>
+
+<script>
+  document.querySelectorAll('#navbar a[href="/cv/"]').forEach(function(link) {
+    link.href = "/assets/pdf/Baiwen_Peng_CV.pdf";
+    link.setAttribute("download", "Baiwen_Peng_CV.pdf");
+  });
+</script>
