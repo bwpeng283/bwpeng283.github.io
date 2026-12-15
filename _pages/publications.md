@@ -30,10 +30,10 @@ nav_order: 1
     margin-bottom: 25px;
   }
 
-  @media (min-width: 576px) {
+    @media (min-width: 576px) {
     .publications .bibliography .abbr {
-      flex: 0 0 23% !important;
-      max-width: 23% !important;
+      flex: 0 0 28% !important;
+      max-width: 28% !important;
     }
 
     .publications .bibliography .abbr + div {
@@ -45,7 +45,7 @@ nav_order: 1
 
   .publications .bibliography .abbr .badge {
     white-space: nowrap !important;
-    font-size: 12px;
+    font-size: 11px !important;
     padding: 5px 6px;
     width: 100%;
   }
