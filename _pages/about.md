@@ -7,10 +7,9 @@ subtitle: ""
 profile:
   align: left
   image: Headshot.png
-  image_circular: true
+  image_circular: false
   more_info: >
     <div style="text-align:center; font-family:Arial,sans-serif; font-size:14px; line-height:1.6;">
-      <div style="font-size:20px; font-weight:700; margin-bottom:6px;">Baiwen Peng</div>
       <div>Ph.D. Candidate</div>
       <div>University of Minnesota, Twin Cities</div>
 
@@ -49,7 +48,12 @@ My research explores how the common good is understood and enacted in higher edu
 
 Previously, I received my M.Ed. in Comparative and Global Studies in Education and Development from the University of Hong Kong and my B.A. in English from China University of Geosciences (Beijing).
 
-#Comparative and International Education  #Education Alternatives  #Higher Education  #East Asia
+<div class="research-keywords">
+  <span>Comparative and International Education</span>
+  <span>Educational Alternatives</span>
+  <span>Higher Education</span>
+  <span>East Asia</span>
+</div>
 
 <style>
   :root {
@@ -103,6 +107,43 @@ padding-top: 20px;
     font-weight: 800 !important;
     font-size: 1.08em !important;
     line-height: 1.4;
+  }
+    /* Profile photo */
+  .profile img {
+    border-radius: 12px !important;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.10);
+  }
+
+  /* Profile spacing */
+  @media (min-width: 576px) {
+    .profile.float-left {
+      margin-right: 32px !important;
+    }
+  }
+
+  /* Profile information */
+  .profile .more-info {
+    margin-top: 18px;
+    line-height: 1.6;
+  }
+
+  /* Research keywords */
+  .research-keywords {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 24px;
+    margin-bottom: 20px;
+  }
+
+  .research-keywords span {
+    background: rgba(104,172,229,0.12);
+    color: #326F9F;
+    border: 1px solid rgba(104,172,229,0.25);
+    border-radius: 5px;
+    padding: 6px 12px;
+    font-size: 0.85rem;
+    font-weight: 500;
   }
 </style>
 
