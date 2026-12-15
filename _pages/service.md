@@ -66,22 +66,39 @@ Council of Graduate Students
 
   h2 {
     color: #68ACE5;
-    font-weight: 600;
-    margin-top: 35px;
-    margin-bottom: 20px;
+    font-weight: 700;
+    font-size: 1.65rem;
+    border-left: 4px solid #68ACE5;
+    padding-left: 12px;
+    margin-top: 45px;
+    margin-bottom: 25px;
   }
 
   h3 {
     font-size: 1.2rem;
-    font-weight: 600;
+    font-weight: 700;
+    background: rgba(104, 172, 229, 0.10);
+    border-radius: 5px;
+    padding: 12px 15px;
     margin-top: 25px;
-    margin-bottom: 15px;
+    margin-bottom: 20px;
   }
 
   li {
-    margin-bottom: 8px;
+    margin-bottom: 12px;
+    line-height: 1.65;
   }
-    #navbar .navbar-brand,
+
+  li::marker {
+    color: #68ACE5;
+  }
+
+  .post p {
+    line-height: 1.7;
+    margin-bottom: 16px;
+  }
+
+  #navbar .navbar-brand,
   #navbar .navbar-brand span {
     font-weight: 700 !important;
   }
