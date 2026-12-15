@@ -7,21 +7,6 @@ nav: true
 nav_order: 3
 ---
 
-## Editorial Service
-
-**Editor**  
-*World’s Education Journal* by CEHD International Student Community, University of Minnesota, Twin Cities
-
-**Editorial Assistant**  
-*Journal of Human Sciences and Extension*, Mississippi State University
-
-## Journal Peer Review
-
-- *Comparative Education*
-- *Journal of Comparative & International Higher Education*
-- *Journal of Ethnic and Migration Studies*
-- *Family Relations*
-
 ## Professional Association Service
 
 ### Comparative and International Education Society (CIES)
@@ -39,6 +24,21 @@ nav_order: 3
 
 - **Awards Committee Member**, Arts-Based Education Research SIG — Outstanding Dissertation Award (2026–Present)
 - **Reviewer and Session Chair**, 2025 Annual Conference (2024–2025)
+
+## Editorial Service
+
+**Editor**  
+*World’s Education Journal* by CEHD International Student Community, University of Minnesota, Twin Cities
+
+**Editorial Assistant**  
+*Journal of Human Sciences and Extension*, Mississippi State University
+
+## Journal Peer Review
+
+- *Comparative Education*
+- *Journal of Comparative & International Higher Education*
+- *Journal of Ethnic and Migration Studies*
+- *Family Relations*
 
 ## University and Departmental Service
 
