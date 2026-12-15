@@ -49,6 +49,11 @@ nav_order: 1
     padding: 5px 6px;
     width: 100%;
   }
+    .publications .author > em {
+    font-weight: 700 !important;
+    font-style: normal !important;
+    border-bottom: none !important;
+  }
 </style>
 
 <script>
