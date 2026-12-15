@@ -54,8 +54,17 @@ nav_order: 1
     font-style: normal !important;
     border-bottom: none !important;
   }
-    .publications .bibliography .title {
+  .publications .bibliography .title {
+    font-weight: 800 !important;
+    font-size: 1.08em !important;
+    line-height: 1.4;
+  }
+
+  .publications .author em {
     font-weight: 700 !important;
+    font-style: normal !important;
+    border-bottom: none !important;
+    text-decoration: none !important;
   }
 </style>
 
