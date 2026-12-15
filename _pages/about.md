@@ -93,6 +93,11 @@ Previously, I received my M.Ed. in Comparative and Global Studies in Education a
 h2:has(a[href$="/publications/"]) {
 padding-top: 20px;
   }
+    .publications .author > em {
+    font-weight: 700 !important;
+    font-style: normal !important;
+    border-bottom: none !important;
+  }
 </style>
 
 <script>
