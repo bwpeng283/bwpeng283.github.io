@@ -66,6 +66,10 @@ nav_order: 1
     border-bottom: none !important;
     text-decoration: none !important;
   }
+    #navbar .navbar-brand,
+  #navbar .navbar-brand span {
+    font-weight: 700 !important;
+  }
 </style>
 
 <script>
