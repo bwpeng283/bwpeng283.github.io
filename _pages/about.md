@@ -99,6 +99,9 @@ padding-top: 20px;
     border-bottom: none !important;
     text-decoration: none !important;
   }
+    .publications .bibliography .title {
+    font-weight: 700 !important;
+  }
 </style>
 
 <script>
