@@ -13,3 +13,10 @@ This page displays a collection of courses with detailed schedules, materials, a
 {% include calendar.liquid calendar_id='test@gmail.com' timezone='Asia/Shanghai' %}
 
 {% include courses.liquid %}
+
+<style>
+  :root {
+    --global-theme-color: #68ACE5;
+    --global-hover-color: #68ACE5;
+  }
+</style>
