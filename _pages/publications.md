@@ -54,6 +54,9 @@ nav_order: 1
     font-style: normal !important;
     border-bottom: none !important;
   }
+    .publications .bibliography .title {
+    font-weight: 700 !important;
+  }
 </style>
 
 <script>
