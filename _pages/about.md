@@ -43,7 +43,7 @@ latest_posts:
   limit: 3
 ---
 
-Hi! I am a Ph.D. candidate in Comparative and International Development Education at the University of Minnesota, Twin Cities.
+Hi! I am a Ph.D. candidate in Comparative and International Development Education at the University of Minnesota, Twin Cities, with a graduate minor in Program Evaluation.
 
 My research explores how the common good is understood and enacted in higher education. My Ph.D. dissertation focuses on an informal learning community at a university in Hong Kong. The community offers an alternative to mainstream higher education models, with an emphasis on cultivating social responsibility and citizenship among undergraduate students. To account for the nature of this community, I developed *minjian* (民间), a Chinese concept meaning "among the people," as a theoretical framework.
 
