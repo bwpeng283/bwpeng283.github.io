@@ -90,6 +90,9 @@ Previously, I received my M.Ed. in Comparative and Global Studies in Education a
     padding: 5px 6px;
     width: 100%;
   }
+h2:has(a[href$="/publications/"]) {
+padding-top: 20px;
+  }
 </style>
 
 <script>
