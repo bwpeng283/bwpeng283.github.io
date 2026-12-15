@@ -81,6 +81,10 @@ Council of Graduate Students
   li {
     margin-bottom: 8px;
   }
+    #navbar .navbar-brand,
+  #navbar .navbar-brand span {
+    font-weight: 700 !important;
+  }
 </style>
 
 <script>
