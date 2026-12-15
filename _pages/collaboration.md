@@ -48,6 +48,10 @@ Please feel free to reach out via [email](mailto:peng0482@umn.edu). I look forwa
     margin-top: 25px;
     margin-bottom: 15px;
   }
+    #navbar .navbar-brand,
+  #navbar .navbar-brand span {
+    font-weight: 700 !important;
+  }
 </style>
 
 <script>
